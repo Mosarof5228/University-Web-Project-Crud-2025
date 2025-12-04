@@ -1,0 +1,127 @@
+/* Center the form */
+.form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 0;
+    margin-bottom: 20px;
+    background: linear-gradient(135deg, #dfe9f3, #ffffff);
+}
+
+/* Form Card */
+.styled-form {
+    width: 380px;
+    background: #ffffffee;
+    padding: 30px 35px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    backdrop-filter: blur(4px);
+    font-family: "Roboto Slab", serif;
+    animation: fadeIn 0.6s ease-out;
+    transition: transform 0.3s;
+}
+
+.styled-form:hover {
+    transform: translateY(-3px);
+}
+
+/* Title */
+.styled-form h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #3c4a69;
+    font-weight: 700;
+    font-size: 26px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Input Row */
+.form-group {
+    margin-bottom: 18px;
+}
+
+/* Labels */
+.form-group label {
+    display: block;
+    font-size: 15px;
+    margin-bottom: 7px;
+    color: #444;
+    font-weight: 600;
+}
+
+/* Inputs */
+.form-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid #bfc5d2;
+    outline: none;
+    background: #f8f9ff;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+/* Input focus */
+.form-group input:focus {
+    border-color: #4a90e2;
+    background: #fff;
+    box-shadow: 0 0 8px rgba(74,144,226,0.4);
+}
+
+/* Submit Button */
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    background: #4a90e2;
+    color: white;
+    border-radius: 10px;
+    font-size: 17px;
+    cursor: pointer;
+    letter-spacing: 0.5px;
+    transition: 0.3s ease;
+    font-weight: 600;
+}
+
+.submit-btn:hover {
+    background: #3b7cc4;
+    transform: scale(1.03);
+}
+
+/* Back to Home Section */
+.back-to-home-page {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+/* Back Button */
+#back-btn {
+    border-radius: 6px;
+    background-color: #4650d4;
+    padding: 10px 18px;
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+#back-btn:hover {
+    background-color: #333cb7;
+    transform: scale(1.05);
+}
+
+/* Fade Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,148 @@
+* {
+    font-family: "Roboto Slab", serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #c8e6c9, #81c784);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    margin-top: 40px;
+    color: white;
+    font-size: 42px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+}
+
+.login-form {
+    width: 400px; /* increased size */
+    margin-top: 30px;
+    background: #ffffffee;
+    padding: 35px; /* increased padding */
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+.login-form h3 {
+    text-align: center;
+    color: #4caf50;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input[type="text"],
+input[type="password"] {
+    padding: 14px; /* bigger inputs */
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid #bdbdbd;
+    outline: none;
+    transition: 0.3s;
+    font-size: 16px;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: #4caf50;
+    box-shadow: 0 0 6px #4caf5080;
+}
+
+.login-btn {
+    background: #43a047;
+    color: white;
+    width: 100%;
+    padding: 14px; /* bigger button */
+    border-radius: 8px;
+    border: none;
+    font-size: 20px; /* bigger text */
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 20px; /* added top margin */
+}
+
+.login-btn:hover {
+    background: #2e7d32;
+    transform: scale(1.05);
+}
+
+.signup-holder {
+    margin-top: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.signup-holder p {
+    font-size: 16px;
+}
+
+#signup-btn {
+    padding: 10px 18px;
+    background: #00796b;
+    color: white;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 16px;
+}
+
+#signup-btn:hover {
+    background: #004d40;
+    transform: scale(1.05);
+}
+
+.error {
+    color: red;
+}
+
+.error h3 {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.hidden {
+    display: none;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 480px) {
+    .login-form {
+        width: 90%;
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .login-btn {
+        font-size: 18px;
+        padding: 12px;
+    }
+}
